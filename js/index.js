@@ -1,4 +1,4 @@
-console.log("Hello");
+console.log("script loaded");
 
 console.log(window.location);
 
@@ -20,7 +20,7 @@ if (id) {
     fetch(url)
         .then((response) => {
 
-            console.log(response);
+            console.log("response:", response);
 
             return response.json()
 
@@ -72,5 +72,4 @@ if (id) {
     console.log(JSON.parse(localStorage.getItem("jeux")));
 }
 
-
-
+console.log("END");
