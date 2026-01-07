@@ -1,5 +1,7 @@
 # TODO
 
+- [] Déployer l'application
+
 ## SEO
 
 - `index.html` qui est la première page du site
